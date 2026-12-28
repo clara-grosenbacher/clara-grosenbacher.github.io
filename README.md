@@ -8,10 +8,10 @@
 </head>
 <html>
     <head>
-        Portfolio
+        Hi!
     </head>
     <body>
-        Hi, I'm Clara Grosenbacher, a writer, editor, and content creator 
+        I'm Clara Grosenbacher, a writer, editor, and content creator.  
     </body>
     <p>
       <h3>End User Documentation </h3>
