@@ -11,7 +11,7 @@
         Hi!
     </head>
     <body>
-        I'm Clara Grosenbacher, a writer, editor, and content creator.  
+        <p>I'm Clara Grosenbacher, a writer, editor, and content creator.</p>  
     </body>
     <p>
       <h3>End User Documentation </h3>
