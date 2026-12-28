@@ -1,3 +1,4 @@
+<head><!DOCTYPE html></head>
 <html>
     <head>
         Portfolio
