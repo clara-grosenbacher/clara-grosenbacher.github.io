@@ -1,11 +1,4 @@
-<head>
-    <style> 
-        body {
-            background-color: light blue;
-            color: black;
-            }
-    </style>    
-</head>
+
 <html>
     <head>
         Hi!
